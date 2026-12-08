@@ -10,5 +10,5 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Rank / Score |
 | --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/xDiOusSSmA/) | 13 | 7 | 6 | 0 | #5,000,001 |
+| [LeetCode](https://leetcode.com/u/xDiOusSSmA/) | 17 | 10 | 7 | 0 | #5,000,001 |
 <!-- COMMITDSA_END -->
