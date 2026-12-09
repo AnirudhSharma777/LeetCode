@@ -12,3 +12,19 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | --- | --- | --- | --- | --- | --- |
 | [LeetCode](https://leetcode.com/u/xDiOusSSmA/) | 19 | 10 | 8 | 1 | #5,000,001 |
 <!-- COMMITDSA_END -->
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+<!---LeetCode Topics End-->
