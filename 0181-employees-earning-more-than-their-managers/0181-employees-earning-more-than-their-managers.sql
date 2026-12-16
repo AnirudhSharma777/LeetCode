@@ -1,6 +1,8 @@
 # Write your MySQL query statement below
+
+
 SELECT e.name AS Employee FROM Employee e
 WHERE e.salary > (
-    SELECT m.salary FROM Employee m
-    WHERE m.id = e.managerId
+    SELECT  e1.salary FROM Employee e1
+    WHERE e1.id = e.managerId
 )
