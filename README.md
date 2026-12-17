@@ -22,12 +22,14 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0018-4sum](https://github.com/AnirudhSharma777/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0454-4sum-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0454-4sum-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0205-isomorphic-strings](https://github.com/AnirudhSharma777/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0454-4sum-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0454-4sum-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
