@@ -75,10 +75,12 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/AnirudhSharma777/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/AnirudhSharma777/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/AnirudhSharma777/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/AnirudhSharma777/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -108,5 +110,6 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/AnirudhSharma777/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [2235-add-two-integers](https://github.com/AnirudhSharma777/LeetCode/tree/main/2235-add-two-integers/) | Easy |
 <!---LeetCode Topics End-->
