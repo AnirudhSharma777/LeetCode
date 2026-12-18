@@ -22,6 +22,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0018-4sum](https://github.com/AnirudhSharma777/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0075-sort-colors](https://github.com/AnirudhSharma777/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0454-4sum-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0454-4sum-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -89,6 +90,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0018-4sum](https://github.com/AnirudhSharma777/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0075-sort-colors](https://github.com/AnirudhSharma777/LeetCode/tree/main/0075-sort-colors/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -109,6 +111,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0018-4sum](https://github.com/AnirudhSharma777/LeetCode/tree/main/0018-4sum/) | Medium |
+| [0075-sort-colors](https://github.com/AnirudhSharma777/LeetCode/tree/main/0075-sort-colors/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -127,4 +130,12 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/AnirudhSharma777/LeetCode/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/AnirudhSharma777/LeetCode/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
