@@ -21,6 +21,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0014-longest-common-prefix](https://github.com/AnirudhSharma777/LeetCode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0018-4sum](https://github.com/AnirudhSharma777/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0219-contains-duplicate-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0454-4sum-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0454-4sum-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -87,6 +88,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | ------- | ------- |
 | [0018-4sum](https://github.com/AnirudhSharma777/LeetCode/tree/main/0018-4sum/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,4 +115,16 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0002-add-two-numbers](https://github.com/AnirudhSharma777/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [2235-add-two-integers](https://github.com/AnirudhSharma777/LeetCode/tree/main/2235-add-two-integers/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
