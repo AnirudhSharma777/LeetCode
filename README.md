@@ -116,6 +116,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/AnirudhSharma777/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
+| [0007-reverse-integer](https://github.com/AnirudhSharma777/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [2235-add-two-integers](https://github.com/AnirudhSharma777/LeetCode/tree/main/2235-add-two-integers/) | Easy |
 ## Dynamic Programming
