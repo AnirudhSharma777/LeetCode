@@ -30,6 +30,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/AnirudhSharma777/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0205-isomorphic-strings](https://github.com/AnirudhSharma777/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0454-4sum-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0454-4sum-ii/) | Medium |
@@ -41,6 +42,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/AnirudhSharma777/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/AnirudhSharma777/LeetCode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0205-isomorphic-strings](https://github.com/AnirudhSharma777/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
@@ -120,6 +122,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0002-add-two-numbers](https://github.com/AnirudhSharma777/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/AnirudhSharma777/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0009-palindrome-number/) | Easy |
+| [0013-roman-to-integer](https://github.com/AnirudhSharma777/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [2235-add-two-integers](https://github.com/AnirudhSharma777/LeetCode/tree/main/2235-add-two-integers/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
