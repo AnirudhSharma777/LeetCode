@@ -1,50 +1,21 @@
 class Solution {
     public List<List<String>> groupAnagrams(String[] strs) {
-        List<List<String>> ans = new ArrayList<>();
-        
-        for (String str : strs) {
-            boolean isGrouped = false;
+        HashMap<String,List<String>> hm = new HashMap<>();
+       
+        for(String str : strs){
+            
+            char[] ch = str.toCharArray();
+            Arrays.sort(ch);
 
-            for (List<String> group : ans) {
-                if (isGrouped(str, group.get(0))) {
-                    group.add(str);
-                    isGrouped = true;
-                    break;
-                }
+            String s = new String(ch);
+
+            if(!hm.containsKey(s)){
+                hm.put(s,new ArrayList<>());
             }
 
-            if (!isGrouped) {
-                List<String> newGroup = new ArrayList<>();
-                newGroup.add(str);
-                ans.add(newGroup);
-            }
+            hm.get(s).add(str);
         }
 
-        return ans;
-    }
-
-    private boolean isGrouped(String s,String s1){
-
-        if(s.length() != s1.length()){
-            return false;
-        }
-        
-        int[] freq = new int[26];
-
-        for(char c : s.toCharArray()){
-            freq[c-'a']++;
-        }
-
-        for(char ch : s1.toCharArray()){
-            freq[ch-'a']--;
-        }
-
-        for(int i : freq){
-            if(i != 0){
-                return false;
-            }
-        }
-
-        return true;        
+        return new ArrayList<>(hm.values());
     }
 }
