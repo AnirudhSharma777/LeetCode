@@ -54,6 +54,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/AnirudhSharma777/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0205-isomorphic-strings](https://github.com/AnirudhSharma777/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
+| [0394-decode-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0394-decode-string/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -97,6 +98,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/AnirudhSharma777/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/AnirudhSharma777/LeetCode/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0394-decode-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0394-decode-string/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,6 +154,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0394-decode-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0394-decode-string/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
