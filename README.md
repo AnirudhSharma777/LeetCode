@@ -57,6 +57,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0049-group-anagrams](https://github.com/AnirudhSharma777/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0179-largest-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0179-largest-number/) | Medium |
 | [0205-isomorphic-strings](https://github.com/AnirudhSharma777/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
+| [0344-reverse-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0394-decode-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0394-decode-string/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
@@ -112,6 +113,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/AnirudhSharma777/LeetCode/tree/main/0075-sort-colors/) | Medium |
+| [0344-reverse-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/AnirudhSharma777/LeetCode/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
