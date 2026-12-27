@@ -29,6 +29,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0066-plus-one](https://github.com/AnirudhSharma777/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/AnirudhSharma777/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0179-largest-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0179-largest-number/) | Medium |
+| [0189-rotate-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/AnirudhSharma777/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0268-missing-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0268-missing-number/) | Easy |
@@ -121,6 +122,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/AnirudhSharma777/LeetCode/tree/main/0075-sort-colors/) | Medium |
+| [0189-rotate-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/AnirudhSharma777/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/AnirudhSharma777/LeetCode/tree/main/0658-find-k-closest-elements/) | Medium |
@@ -163,6 +165,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0009-palindrome-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/AnirudhSharma777/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/AnirudhSharma777/LeetCode/tree/main/0066-plus-one/) | Easy |
+| [0189-rotate-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0268-missing-number/) | Easy |
 | [2235-add-two-integers](https://github.com/AnirudhSharma777/LeetCode/tree/main/2235-add-two-integers/) | Easy |
 ## Dynamic Programming
