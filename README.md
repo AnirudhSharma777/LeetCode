@@ -18,6 +18,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/AnirudhSharma777/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/AnirudhSharma777/LeetCode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/AnirudhSharma777/LeetCode/tree/main/0015-3sum/) | Medium |
@@ -43,6 +44,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/AnirudhSharma777/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/AnirudhSharma777/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0049-group-anagrams](https://github.com/AnirudhSharma777/LeetCode/tree/main/0049-group-anagrams/) | Medium |
 | [0205-isomorphic-strings](https://github.com/AnirudhSharma777/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
