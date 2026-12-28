@@ -31,6 +31,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0066-plus-one](https://github.com/AnirudhSharma777/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/AnirudhSharma777/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnirudhSharma777/LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/AnirudhSharma777/LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/AnirudhSharma777/LeetCode/tree/main/0169-majority-element/) | Easy |
 | [0179-largest-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0179-largest-number/) | Medium |
 | [0189-rotate-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0189-rotate-array/) | Medium |
@@ -193,6 +194,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/AnirudhSharma777/LeetCode/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AnirudhSharma777/LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0152-maximum-product-subarray](https://github.com/AnirudhSharma777/LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
