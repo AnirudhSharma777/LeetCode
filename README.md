@@ -51,6 +51,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0977-squares-of-a-sorted-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1991-find-the-middle-index-in-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2016-maximum-difference-between-increasing-elements](https://github.com/AnirudhSharma777/LeetCode/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
