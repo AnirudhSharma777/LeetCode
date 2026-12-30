@@ -50,6 +50,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0724-find-pivot-index](https://github.com/AnirudhSharma777/LeetCode/tree/main/0724-find-pivot-index/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
+| [1991-find-the-middle-index-in-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,6 +74,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0238-product-of-array-except-self](https://github.com/AnirudhSharma777/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/AnirudhSharma777/LeetCode/tree/main/0724-find-pivot-index/) | Easy |
+| [1991-find-the-middle-index-in-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
