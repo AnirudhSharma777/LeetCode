@@ -47,6 +47,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0454-4sum-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0454-4sum-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/AnirudhSharma777/LeetCode/tree/main/0658-find-k-closest-elements/) | Medium |
+| [0724-find-pivot-index](https://github.com/AnirudhSharma777/LeetCode/tree/main/0724-find-pivot-index/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 ## Hash Table
@@ -71,6 +72,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/AnirudhSharma777/LeetCode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0724-find-pivot-index](https://github.com/AnirudhSharma777/LeetCode/tree/main/0724-find-pivot-index/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
