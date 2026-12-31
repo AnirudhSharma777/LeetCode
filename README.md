@@ -83,6 +83,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0014-longest-common-prefix](https://github.com/AnirudhSharma777/LeetCode/tree/main/0014-longest-common-prefix/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/AnirudhSharma777/LeetCode/tree/main/0049-group-anagrams/) | Medium |
+| [0125-valid-palindrome](https://github.com/AnirudhSharma777/LeetCode/tree/main/0125-valid-palindrome/) | Easy |
 | [0179-largest-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0179-largest-number/) | Medium |
 | [0205-isomorphic-strings](https://github.com/AnirudhSharma777/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0344-reverse-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0344-reverse-string/) | Easy |
@@ -146,6 +147,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0042-trapping-rain-water](https://github.com/AnirudhSharma777/LeetCode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/AnirudhSharma777/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
+| [0125-valid-palindrome](https://github.com/AnirudhSharma777/LeetCode/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/AnirudhSharma777/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0344-reverse-string/) | Easy |
