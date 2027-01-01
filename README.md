@@ -66,6 +66,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0268-missing-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnirudhSharma777/LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0454-4sum-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0454-4sum-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/AnirudhSharma777/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
@@ -87,6 +88,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | [0179-largest-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0179-largest-number/) | Medium |
 | [0205-isomorphic-strings](https://github.com/AnirudhSharma777/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0344-reverse-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0344-reverse-string/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0394-decode-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0394-decode-string/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
@@ -247,6 +249,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/AnirudhSharma777/LeetCode/tree/main/0169-majority-element/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -255,4 +258,8 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AnirudhSharma777/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
