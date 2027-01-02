@@ -124,6 +124,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AnirudhSharma777/LeetCode/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0268-missing-number](https://github.com/AnirudhSharma777/LeetCode/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/AnirudhSharma777/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/AnirudhSharma777/LeetCode/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AnirudhSharma777/LeetCode/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/AnirudhSharma777/LeetCode/tree/main/0658-find-k-closest-elements/) | Medium |
@@ -262,4 +263,8 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/AnirudhSharma777/LeetCode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/AnirudhSharma777/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
